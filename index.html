@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo Misterioso</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            margin-top: 40px;
+        }
+
+        #score {
+            font-size: 24px;
+            margin: 20px;
+        }
+
+        #btn {
+            font-size: 20px;
+            padding: 20px 40px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: #ffcc00;
+            color: #333;
+        }
+
+        #btn:hover {
+            background-color: #ffaa00;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎮 Jogo Misterioso</h1>
+    <p id="score">Pontuação: 0</p>
+    <button id="btn">Clique aqui!</button>
+
+    <script>
+        let pontos = 0;
+        const botao = document.getElementById("btn");
+        const score = document.getElementById("score");
+
+        botao.addEventListener("click", () => {
+            pontos++;
+            score.textContent = "Pontuação: " + pontos;
+
+            if (pontos % 10 === 0) {
+                alert("Boa! Você fez " + pontos + " pontos!");
+            }
+        });
+    </script>
+
+</body>
+</html>
